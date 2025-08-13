@@ -1,0 +1,7 @@
+// Status: 204, time: 719ms, size: 0 B
+### Delete an entity
+DELETE http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174000 HTTP/1.1
+date: Thu, 07 Aug 2025 12:09:55 GMT
+
+
+>> D:\Java Full Stack Projects\Microservices\patient-management\.idea\httpClient\08-07\Delete an entity\2025-08-07T173955.txt

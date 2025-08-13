@@ -1,0 +1,13 @@
+// Size: 148 B
+### Updates an existing patient entity
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174000 HTTP/1.1
+Content-Type: application/json
+Content-Length: 148
+
+{
+    "name": "Sahil Mane 2",
+    "email": "alice.johnson@example.com",
+    "address": "123 Main St, Sangrul",
+    "dateOfBirth": "1985-06-15"
+  }
+

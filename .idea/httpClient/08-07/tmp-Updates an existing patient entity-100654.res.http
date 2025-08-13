@@ -1,0 +1,15 @@
+// Status: 200, time: 856ms, size: 166 B
+### Updates an existing patient entity
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174000 HTTP/1.1
+content-type: application/json
+date: Thu, 07 Aug 2025 16:36:54 GMT
+transfer-encoding: chunked
+
+{
+  "id": "123e4567-e89b-12d3-a456-426614174000",
+  "name": "Viraj Patil",
+  "email": "viraj.patil01@example.com",
+  "address": "123 Main St, Springfield",
+  "dateOfBirth": "1985-06-15"
+}
+>> D:\Java Full Stack Projects\Microservices\patient-management\.idea\httpClient\08-07\Updates an existing patient entity\2025-08-07T220654.json

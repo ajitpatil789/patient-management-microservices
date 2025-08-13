@@ -1,0 +1,12 @@
+// Status: 400, time: 197ms, size: 49 B
+### Updates an existing patient entity
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174000 HTTP/1.1
+connection: close
+content-type: application/json
+date: Thu, 07 Aug 2025 12:07:34 GMT
+transfer-encoding: chunked
+
+{
+  "registeredDate": "Registered Date is mandatory"
+}
+>> D:\Java Full Stack Projects\Microservices\patient-management\.idea\httpClient\08-07\Updates an existing patient entity\2025-08-07T173734.json

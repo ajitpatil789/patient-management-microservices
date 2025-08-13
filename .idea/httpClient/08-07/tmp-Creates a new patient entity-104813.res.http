@@ -1,0 +1,15 @@
+// Status: 200, time: 435ms, size: 174 B
+### Creates a new patient entity
+POST http://localhost:4000/patients HTTP/1.1
+content-type: application/json
+date: Thu, 07 Aug 2025 17:18:13 GMT
+transfer-encoding: chunked
+
+{
+  "id": "a38cefa9-d4ca-447c-9717-f95819b5be9b",
+  "name": "Carry Doe",
+  "email": "carry.smith@example.com",
+  "address": "123 Main St, Springfield, USA amsshi",
+  "dateOfBirth": "1992-01-01"
+}
+>> D:\Java Full Stack Projects\Microservices\patient-management\.idea\httpClient\08-07\Creates a new patient entity\2025-08-07T224813.json

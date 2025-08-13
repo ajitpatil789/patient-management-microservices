@@ -1,0 +1,12 @@
+// Status: 400, time: 412ms, size: 30 B
+### Creates a new patient entity
+POST http://localhost:4000/patients HTTP/1.1
+connection: close
+content-type: application/json
+date: Thu, 07 Aug 2025 10:52:34 GMT
+transfer-encoding: chunked
+
+{
+  "email": "Email is mandatory"
+}
+>> D:\Java Full Stack Projects\Microservices\patient-management\.idea\httpClient\08-07\Creates a new patient entity\2025-08-07T162234.json

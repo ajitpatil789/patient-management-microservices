@@ -1,0 +1,15 @@
+// Status: 200, time: 614ms, size: 159 B
+### HTTP Request ▏#1
+POST http://localhost:4000/patients HTTP/1.1
+content-type: application/json
+date: Thu, 07 Aug 2025 10:09:22 GMT
+transfer-encoding: chunked
+
+{
+  "id": "45b9bd66-18f4-468e-8d00-99804a1aa8fd",
+  "name": "John Doe",
+  "email": "john@example.com",
+  "address": "123 Main St, Springfield, USA",
+  "dateOfBirth": "1990-01-01"
+}
+>> D:\Java Full Stack Projects\Microservices\patient-management\.idea\httpClient\08-07\HTTP Request ▏#1\2025-08-07T153922.json
